@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asiyah</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Georgia, serif;
+  background:radial-gradient(circle at center,#3b0000,#000);
+  overflow:hidden;
+}
+
+/* INTRO BALLOON */
+#intro{
+  position:fixed;
+  inset:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  background:radial-gradient(circle at center,#4a0000,#000);
+  z-index:9999;
+}
+
+.balloon{
+  font-size:100px;
+  cursor:pointer;
+  animation:float 3s ease-in-out infinite;
+  position:relative;
+}
+
+.balloon-text{
+  position:absolute;
+  top:45%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  font-size:16px;
+  color:white;
+  letter-spacing:2px;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+}
+
+/* NOTE */
+#noteScreen{
+  position:fixed;
+  inset:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:rgba(0,0,0,.85);
+  opacity:0;
+  visibility:hidden;
+  transition:1s;
+}
+
+.note{
+  background:#fdf6e3;
+  padding:60px;
+  max-width:800px;
+  border-radius:8px;
+  box-shadow:0 30px 80px rgba(0,0,0,.6);
+  transform:scale(.8);
+  transition:1s;
+  font-family:"Brush Script MT", cursive;
+  line-height:1.8;
+  font-size:20px;
+  position:relative;
+}
+
+.note span{
+  font-size:40px;
+  position:absolute;
+  top:20px;
+  right:30px;
+}
+
+.enter-btn{
+  margin-top:30px;
+  padding:10px 25px;
+  border:none;
+  background:black;
+  color:white;
+  cursor:pointer;
+}
+
+/* MAIN */
+#main{
+  display:none;
+  overflow-y:auto;
+  height:100vh;
+  color:#f5eaea;
+  background:linear-gradient(to bottom,#140000,#000);
+}
+
+header{
+  text-align:center;
+  padding:30px;
+  letter-spacing:6px;
+  font-size:20px;
+}
+
+.hero{
+  height:60vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:60px;
+}
+
+.section{
+  padding:80px 30px;
+  text-align:center;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:40px;
+  margin-top:40px;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:30px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+.card button{
+  margin-top:15px;
+  padding:8px 20px;
+  background:transparent;
+  border:1px solid gold;
+  color:gold;
+  cursor:pointer;
+}
+
+.message{
+  margin-top:40px;
+  max-width:700px;
+  margin-left:auto;
+  margin-right:auto;
+  line-height:1.8;
+  font-size:20px;
+}
+
+.question{
+  margin-top:60px;
+  display:none;
+}
+
+.question button{
+  margin:15px;
+  padding:10px 25px;
+  background:transparent;
+  border:1px solid gold;
+  color:gold;
+  cursor:pointer;
+}
+
+/* MONKEY SEAL */
+#monkeySeal{
+  margin-top:40px;
+  font-size:50px;
+  cursor:pointer;
+  display:none;
+}
+
+#stamp{
+  position:fixed;
+  inset:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:120px;
+  opacity:0;
+  pointer-events:none;
+}
+
+.hand{
+  position:absolute;
+  top:-200px;
+  font-size:100px;
+  animation:stampDown .8s ease forwards;
+}
+
+@keyframes stampDown{
+  to{ top:40%; }
+}
+
+/* ROSES */
+.rose{
+  position:fixed;
+  top:-30px;
+  font-size:24px;
+  animation:fall linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh) rotate(360deg);
+    opacity:0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+  <div class="balloon" onclick="popBalloon()">
+    🎈
+    <div class="balloon-text">POP ME</div>
+  </div>
+</div>
+
+<div id="noteScreen">
+  <div class="note">
+    <span>🌷</span>
+    This is gonna be cringey but oh well…
+
+    Asiyah, where do I even begin. From the very first day we spoke, I knew you were different. As time went on, I just loved you more and more. You give me so much drive and motivation to do well, and I love that about you. I love that you’ve got goals you want to hit — and I know you’re going to hit every single one. Trust me.
+
+    I love that when we talk about the future, we automatically include each other in it. That just feels right.
+
+    The day we were in the park picking flowers and making that bouquet together… that’s a moment I genuinely wouldn’t trade for anything. The way you actually cared about which flowers looked better, like it really mattered — I just stood there thinking how did I get this lucky.
+
+    And I swear I’ll never forget the shawarmas on the bench opposite Oysho. Sitting there, chatting rubbish, catching up, just eating and laughing. I loved every single second of that. Those are some of my favourite moments with you.
+
+    And before you went on holiday — that hug in the cab. You always say you’re not a hugger, you don’t like hugs. But that one was you LOL. That’s why it meant something. I didn’t want to let go.
+
+    I love you so much. I really do. You are going to reach everything you put your mind to — I promise.
+
+    I will always love you, till we are 33 ♥︎
+    <br><br>
+    <button class="enter-btn" onclick="enterMain()">Enter</button>
+  </div>
+</div>
+
+<div id="main">
+  <header>ASIYAH</header>
+  <div class="hero">Private Collection</div>
+
+  <div class="section">
+    <div class="grid">
+      <div class="card">
+        <h3>The Park</h3>
+        <button onclick="showMoment(1)">Open</button>
+      </div>
+      <div class="card">
+        <h3>Shawarma Bench</h3>
+        <button onclick="showMoment(2)">Open</button>
+      </div>
+      <div class="card">
+        <h3>The Cab</h3>
+        <button onclick="showMoment(3)">Open</button>
+      </div>
+    </div>
+
+    <div class="message" id="message"></div>
+
+    <div class="question" id="questionBox">
+      Will we always love each other?
+      <br>
+      <button onclick="yesAnswer()">Yes</button>
+      <button onclick="noAnswer()">No</button>
+    </div>
+
+    <div id="monkeySeal" onclick="stampSeal()">🐒<br><small>Tap to seal it</small></div>
+  </div>
+</div>
+
+<div id="stamp"></div>
+
+<script>
+let opened=0;
+let shown=[];
+
+function popBalloon(){
+  document.getElementById("intro").style.display="none";
+  const note=document.getElementById("noteScreen");
+  note.style.visibility="visible";
+  note.style.opacity="1";
+  document.querySelector(".note").style.transform="scale(1)";
+}
+
+function enterMain(){
+  document.getElementById("noteScreen").style.display="none";
+  document.getElementById("main").style.display="block";
+  startRoses();
+}
+
+function showMoment(id){
+  if(shown.includes(id)) return;
+  shown.push(id);
+  opened++;
+
+  const box=document.getElementById("message");
+
+  if(id===1){
+    box.innerHTML="Making that bouquet together in the park felt real. You actually caring about which flowers looked better — I just stood there thinking how did I get this lucky.";
+  }
+  if(id===2){
+    box.innerHTML="The shawarmas opposite Oysho. Sitting there chatting rubbish and just eating. Some of my favourite times with you.";
+  }
+  if(id===3){
+    box.innerHTML="That hug before your holiday wasn’t dramatic. It was calm. But that one was you LOL. That’s why it stuck.";
+  }
+
+  if(opened===3){
+    document.getElementById("questionBox").style.display="block";
+  }
+}
+
+function yesAnswer(){
+  document.getElementById("monkeySeal").style.display="block";
+}
+
+function noAnswer(){
+  alert("Wrong answer.");
+}
+
+function stampSeal(){
+  const stamp=document.getElementById("stamp");
+  stamp.innerHTML="🐵";
+  stamp.style.opacity="1";
+
+  const hand=document.createElement("div");
+  hand.className="hand";
+  hand.innerHTML="✋";
+  stamp.appendChild(hand);
+
+  setTimeout(()=>{
+    hand.remove();
+  },800);
+}
+
+function startRoses(){
+  setInterval(()=>{
+    const rose=document.createElement("div");
+    rose.className="rose";
+    rose.innerHTML="🌹";
+    rose.style.left=Math.random()*100+"vw";
+    rose.style.animationDuration=(6+Math.random()*4)+"s";
+    document.body.appendChild(rose);
+    setTimeout(()=>rose.remove(),10000);
+  },1000);
+}
+</script>
+
+</body>
+</html>
